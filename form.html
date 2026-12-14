@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><title>Legacy Hospital Portal</title></head>
+<body style="font-family: Arial; padding: 50px;">
+    <h2>City Hospital - Legacy Donor Intake System</h2>
+    <p><i>(No API available - Requires Manual Web Entry)</i></p>
+    
+    <form id="request-form">
+        <label>Patient Required Blood Type:</label><br>
+        <input type="text" id="blood_type" name="blood_type"><br><br>
+        
+        <label>Required Product:</label><br>
+        <input type="text" id="product" name="product"><br><br>
+        
+        <button type="button" id="submit-btn" onclick="document.getElementById('status').innerText='✅ Data Saved to Legacy Database!';" style="padding: 8px 15px; background: blue; color: white; cursor: pointer;">
+            Submit Request
+        </button>
+    </form>
+    
+    <h3 id="status" style="color:green; margin-top: 20px;"></h3>
+</body>
+</html>

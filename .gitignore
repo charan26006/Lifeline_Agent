@@ -1,0 +1,38 @@
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Donor data and databases
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Operational traces and generated outputs
+traces/*
+!traces/.gitkeep
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pylibs/
+
+# Node.js
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Browser automation
+.playwright/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Local screenshots and generated artifacts
+legacy_success.png
